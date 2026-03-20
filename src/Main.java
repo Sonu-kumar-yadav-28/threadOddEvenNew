@@ -13,7 +13,7 @@ class Print{
                     e.printStackTrace();
                 }
             }else{
-                System.out.println("T1 Odd : "+number);
+                System.out.println("T1 Odd  : "+number);
                 number++;
                 notify();
             }
